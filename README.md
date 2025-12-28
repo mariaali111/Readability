@@ -1,6 +1,8 @@
 # Readability (Coleman–Liau Index)
 
-A C program that analyzes a block of text and estimates the U.S. grade level required to understand it using the **Coleman–Liau readability index**.
+A program that analyzes a block of text and estimates the U.S. grade level required to understand it using the **Coleman–Liau readability index**.
+
+The same algorithm is implemented in **C** and **Python** to demonstrate equivalent logic across languages.
 
 ---
 
@@ -34,15 +36,35 @@ Where:
 
 ---
 
+## Project Structure
+
+```
+readability/
+├── C/
+│ └── readability.c
+├── Python/
+│ └── readability.py
+└── README.md
+```
+
 ## How to Compile and Run
 
-### Compile
+### C Version
+
+#### Compile
 ```bash
 clang readability.c -o readability -lm
 ```
-### Run
+#### Run
 ```bash
 ./readability
+```
+
+### Python Version
+
+#### Run
+```bash
+python readability.py
 ```
 
 ---
@@ -58,10 +80,16 @@ Grade 3
 
 ## Implementation details
 
+### C
+
 - Written in standard C
 - Uses `fgets()` for safe input handling
 - Alphabetic characters are counted as letters
 - Words are identified based on spaces
 - Sentences are detected using `.`, `!`, and `?`
 
+### Python
+- Uses standard input via `input()`
+- Uses built-in string methods for character analysis
+- Logic mirrors the C implementation for consistent results
 
